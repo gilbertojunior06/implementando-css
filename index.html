@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENAI - Curso Front-End</title>
+    <link rel="stylesheet" href="style.css"> <!-- CSS externo -->
+</head>
+<body>
+    <header>
+        <div class="container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <div class="logo-icon">S</div>
+                <span class="logo-text">SENAI - Curso Front-End</span>
+            </a>
+
+            <!-- Navegação -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#post" class="nav-link">Posts</a></li>
+                    <li><a href="#comentarios" class="nav-link">Comentários</a></li>
+                    <li><a href="#rodape" class="nav-link">Rodapé</a></li>
+                </ul>
+            </nav>
+
+            <!-- Ações do cabeçalho -->
+            <div class="header-actions">
+                <a href="#" class="btn-portal">Portal do Aluno</a>
+                <a href="#" class="btn-enroll">Matrículas Abertas</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="inicio">
+        <!-- Conteúdo principal do post -->
+        <article id="post">
+            <h2>Introdução ao HTML Semântico</h2>
+            <p><em>Publicado em 28 de janeiro de 2026 por Professor(a) SENAI</em></p>
+            
+            <p>
+                Nesta aula de Front-End no SENAI, aprendemos sobre a importância das tags semânticas no HTML,
+                como <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code> e <code>&lt;aside&gt;</code>.
+            </p>
+            
+            <p>
+                O uso correto dessas tags melhora a acessibilidade, o SEO e deixa o código mais organizado
+                para futuros desenvolvedores que irão dar manutenção.
+            </p>
+        </article>
+
+        <!-- Seção de comentários -->
+        <section id="comentarios">
+            <h3>Comentários dos Alunos</h3>
+            <article>
+                <h4>Ana</h4>
+                <p>Gostei muito da explicação sobre <code>&lt;aside&gt;</code>, nunca tinha entendido bem!</p>
+            </article>
+            <article>
+                <h4>Carlos</h4>
+                <p>O exemplo prático ajudou bastante a visualizar como usar <code>&lt;section&gt;</code>.</p>
+            </article>
+        </section>
+
+        <!-- Barra lateral -->
+        <aside>
+            <h3>Materiais da Aula</h3>
+            <ul>
+                <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">Documentação HTML</a></li>
+                <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS">Documentação CSS</a></li>
+                <li><a href="https://git-scm.com/book/pt-br/v2">Guia Git</a></li>
+            </ul>
+        </aside>
+    </main>
+
+    <!-- Rodapé com âncora -->
+    <footer id="rodape">
+        <p>&copy; 2026 - SENAI Front-End. Projeto desenvolvido em sala de aula.</p>
+    </footer>
+</body>
+</html>
